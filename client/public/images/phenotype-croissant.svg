@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="gc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F97316"/><stop offset="100%" stop-color="#D05A10"/>
+    </linearGradient>
+    <radialGradient id="bgc" cx="50%" cy="50%">
+      <stop offset="0%" stop-color="#1a2332"/><stop offset="100%" stop-color="#0D1117"/>
+    </radialGradient>
+    <filter id="glc"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="400" height="400" fill="url(#bgc)"/>
+  <!-- Croissant: crescent-shaped distortion, rings compressed on one side -->
+  <g filter="url(#glc)" transform="translate(200,200)">
+    <!-- Rings progressively shifted to create crescent effect -->
+    <ellipse cx="5" cy="5"   rx="20"  ry="20"  fill="none" stroke="url(#gc)" stroke-width="1.4" opacity="0.95"/>
+    <ellipse cx="10" cy="8"  rx="38"  ry="35"  fill="none" stroke="url(#gc)" stroke-width="1.3" opacity="0.85"/>
+    <ellipse cx="15" cy="10" rx="55"  ry="50"  fill="none" stroke="url(#gc)" stroke-width="1.3" opacity="0.7"/>
+    <ellipse cx="18" cy="12" rx="72"  ry="65"  fill="none" stroke="url(#gc)" stroke-width="1.2" opacity="0.55"/>
+    <ellipse cx="20" cy="13" rx="90"  ry="82"  fill="none" stroke="url(#gc)" stroke-width="1.1" opacity="0.4"/>
+    <ellipse cx="20" cy="13" rx="110" ry="100" fill="none" stroke="url(#gc)" stroke-width="1"   opacity="0.3"/>
+    <ellipse cx="18" cy="12" rx="130" ry="120" fill="none" stroke="url(#gc)" stroke-width="0.8" opacity="0.2"/>
+    <!-- Center of ectasia -->
+    <circle cx="5" cy="5" r="2.5" fill="#F97316" opacity="0.8"/>
+    <line x1="-3" y1="5" x2="13" y2="5" stroke="#F97316" stroke-width="0.6" opacity="0.5"/>
+    <line x1="5" y1="-3" x2="5" y2="13" stroke="#F97316" stroke-width="0.6" opacity="0.5"/>
+  </g>
+  <text x="200" y="385" text-anchor="middle" fill="#F97316" font-family="sans-serif" font-size="11" opacity="0.5" letter-spacing="3">CROISSANT 🥐</text>
+</svg>
